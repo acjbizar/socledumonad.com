@@ -13,7 +13,9 @@ python3 -m http.server 8000 --directory www
 ```
 
 Open <http://localhost:8000/>. Drag to orbit, scroll or pinch to zoom, and
-press `M` to toggle fullscreen where the browser supports it. The cube
+press `M` to toggle fullscreen where the browser supports it. A quick
+drag coasts to a stop on release; reduced motion turns off that coasting.
+The cube
 turns once per minute while idle. Dragging, scrolling or pinching holds the
 spin briefly; the Pause button stops it until Play is pressed. The system’s
 reduced-motion preference starts with the spin off. A random

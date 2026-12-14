@@ -4,6 +4,7 @@ import {
 } from './vendor/three-renderer.mjs';
 import { loadPanorama } from './panoramas.mjs';
 import { idleSpinStep } from './idle-spin.mjs';
+import { createOrbitMomentum } from './orbit-momentum.mjs';
 
 const poster = document.getElementById('poster');
 const footer = document.getElementById('scene-info');
@@ -69,6 +70,10 @@ async function start() {
     document.body.append(canvas);
 
     const controls = new TrackballControls(camera, canvas);
+    // Use direct tracking during a drag. Trackball's built-in damping also
+    // moves while the pointer is held and depends on the display refresh rate.
+    controls.staticMoving = true;
+    const orbit = createOrbitMomentum(camera, controls.target);
     controls.minDistance = 92;
     controls.maxDistance = 700;
     let dirty = true;
@@ -95,6 +100,37 @@ async function start() {
     let interacting = false;
     let resumeAt = 0;
     let previousTime;
+    let orbitPointer = null;
+    const pointers = new Set();
+    canvas.addEventListener('pointerdown', event => {
+        orbit.cancel();
+        pointers.add(event.pointerId);
+        orbitPointer = pointers.size === 1 && event.button === 0 ? event.pointerId : null;
+    }, true);
+    const finishPointer = event => {
+        pointers.delete(event.pointerId);
+        if (event.pointerId === orbitPointer) {
+            if (event.type === 'pointerup' && !motionPreference.matches) {
+                const now = performance.now();
+                orbit.beginSample();
+                controls.update();
+                orbit.endSample(now, now - previousTime);
+                orbit.release(now);
+            } else {
+                orbit.cancel();
+            }
+            orbitPointer = null;
+        }
+    };
+    document.addEventListener('pointerup', finishPointer, true);
+    document.addEventListener('pointercancel', finishPointer, true);
+    canvas.addEventListener('wheel', () => orbit.cancel(), { capture: true, passive: true });
+    window.addEventListener('blur', () => {
+        orbit.cancel();
+        orbitPointer = null;
+        pointers.clear();
+    });
+    document.addEventListener('visibilitychange', () => orbit.cancel());
     const setPaused = value => {
         paused = value;
         toggle.textContent = paused ? 'Play' : 'Pause';
@@ -102,7 +138,10 @@ async function start() {
     };
     setPaused(paused);
     toggle.addEventListener('click', () => setPaused(!paused));
-    motionPreference.addEventListener('change', event => setPaused(event.matches));
+    motionPreference.addEventListener('change', event => {
+        orbit.cancel();
+        setPaused(event.matches);
+    });
     controls.addEventListener('start', () => { interacting = true; });
     controls.addEventListener('end', () => {
         interacting = false;
@@ -110,7 +149,12 @@ async function start() {
     });
     controls.addEventListener('change', () => { dirty = true; });
     renderer.setAnimationLoop(now => {
+        orbit.beginSample();
         controls.update();
+        if (orbitPointer !== null && !motionPreference.matches) {
+            orbit.endSample(now, now - previousTime);
+        }
+        if (orbit.advance(now)) dirty = true;
         const step = idleSpinStep(previousTime, now, resumeAt, paused || interacting || canvas.hidden);
         previousTime = now;
         if (step) {
