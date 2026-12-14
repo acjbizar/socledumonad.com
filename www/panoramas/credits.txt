@@ -1,0 +1,24 @@
+Socle du Monad: panorama sources
+================================
+
+The photographs are from Poly Haven, published under CC0 1.0:
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+
+aviation-museum.webp
+  Aviation Museum — Sergej Majboroda
+  https://polyhaven.com/a/aviation_museum
+
+evening-museum-courtyard.webp
+  Evening Museum Courtyard — Grzegorz Wronkowski
+  https://polyhaven.com/a/evening_museum_courtyard
+
+potsdamer-platz.webp
+  Potsdamer Platz — Greg Zaal
+  https://polyhaven.com/a/potsdamer_platz
+
+table-mountain-2.webp
+  Table Mountain 2 — Greg Zaal
+  https://polyhaven.com/a/table_mountain_2
+
+Transformed from the 1K equirectangular HDR originals to tone-mapped sRGB WebP.
