@@ -61,7 +61,7 @@ async function start() {
     camera.lookAt(0, 0, 0);
 
     // Keep the original tiled face artwork multiplied with the reflection.
-    const material = new MeshBasicMaterial({ map: artwork, envMap: environment });
+    const material = new MeshBasicMaterial({ map: artwork, envMap: environment, reflectivity: place.reflectivity ?? 1 });
     const cube = new Mesh(new BoxGeometry(100, 100, 100), material);
     cube.rotation.y = -heading + 0.26;
     scene.add(cube);

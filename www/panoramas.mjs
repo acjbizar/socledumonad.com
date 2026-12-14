@@ -47,6 +47,36 @@ export const panoramas = [
         license: 'CC0 1.0',
         licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/',
     },
+    {
+        file: 'salford-anechoic.webp',
+        heading: 1.57,
+        place: 'Anechoic chamber, University of Salford',
+        author: 'Daniel Wong-McSweeney / Acoustics Research Centre',
+        source: commons('360_anechoic_chamber_salford_university_uk.jpg'),
+        license: 'CC BY 4.0',
+        licenseUrl: cc('by', '4.0'),
+    },
+    {
+        file: 'iss-cupola.webp',
+        heading: 0.32,
+        reflectivity: 0.82,
+        place: 'Cupola, International Space Station',
+        author: 'NASA / Expedition 45',
+        source: commons('ISS-45_Atlantic_Ocean_seen_from_the_Cupola.jpg'),
+        license: 'NASA media use guidelines',
+        licenseUrl: 'https://www.nasa.gov/nasa-brand-center/images-and-media/',
+        note: 'Reprojected fisheye; unphotographed area fades to black',
+    },
+    {
+        file: 'greenhouse-after-dark.webp',
+        heading: 1.57,
+        place: 'Abandoned greenhouse, after dark',
+        author: 'Andreas Mischok / Poly Haven',
+        source: 'https://polyhaven.com/a/abandoned_greenhouse',
+        license: 'CC0 1.0',
+        licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/',
+        note: 'Day-for-night color grade',
+    },
 ];
 
 export async function loadPanorama(load, choices = panoramas, random = Math.random) {

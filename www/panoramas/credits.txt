@@ -37,3 +37,22 @@ san-rocco-chapel.webp — San Rocco chapel, Faggeto Lario
   https://commons.wikimedia.org/wiki/File:Cappella_di_San_Rocco_(Faggeto_Lario)_-_photosphere_of_interior.jpg
   CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
   Converted to WebP.
+
+salford-anechoic.webp — Anechoic chamber, University of Salford
+  Daniel Wong-McSweeney / Acoustics Research Centre, University of Salford
+  https://commons.wikimedia.org/wiki/File:360_anechoic_chamber_salford_university_uk.jpg
+  CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+  Resized and converted to WebP.
+
+iss-cupola.webp — Cupola, International Space Station
+  NASA / Expedition 45, ISS045-E-052035
+  https://commons.wikimedia.org/wiki/File:ISS-45_Atlantic_Ocean_seen_from_the_Cupola.jpg
+  https://www.nasa.gov/nasa-brand-center/images-and-media/
+  Reprojected from a single fisheye photo; the area outside the exposure
+  fades to black. Converted to WebP.
+
+greenhouse-after-dark.webp — Abandoned greenhouse, after dark
+  Andreas Mischok / Poly Haven
+  https://polyhaven.com/a/abandoned_greenhouse
+  CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+  Day-for-night color grade of a daytime photograph. Converted to WebP.
