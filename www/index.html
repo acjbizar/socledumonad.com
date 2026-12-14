@@ -29,6 +29,12 @@
         canvas { display: block; cursor: move; touch-action: none; }
         [hidden] { display: none; }
         #poster { position: absolute; inset: 0; margin: auto; width: min(60vw, 60vh, 342px); height: auto; }
+        #scene-info { position: fixed; inset: auto .5rem .5rem; display: flex; gap: .75rem; align-items: end; justify-content: space-between; pointer-events: none; }
+        #scene-info[hidden] { display: none; }
+        #spin-toggle, #scene-credit { margin: 0; border: 0; border-radius: .2rem; background: #161616; color: #fff; padding: .35rem .5rem; font: .75rem/1.35 system-ui, sans-serif; pointer-events: auto; }
+        #spin-toggle { cursor: pointer; min-height: 2rem; flex: none; }
+        #scene-credit { text-align: right; }
+        #scene-credit a { color: inherit; }
     </style>
     <script type="application/ld+json">
         {
@@ -53,6 +59,10 @@
 </head>
 <body>
 <img id="poster" src="image.png" alt="Socle du Monad, by Alexander Christiaan Jacob">
+<footer id="scene-info" hidden>
+    <button id="spin-toggle" type="button">Pause</button>
+    <p id="scene-credit"></p>
+</footer>
 <script type="module" src="socle.mjs"></script>
 </body>
 </html>

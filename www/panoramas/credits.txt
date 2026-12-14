@@ -1,24 +1,39 @@
-Socle du Monad: panorama sources
-================================
+Socle du Monad: panorama credits
+=================================
 
-The photographs are from Poly Haven, published under CC0 1.0:
-https://polyhaven.com/license
-https://creativecommons.org/publicdomain/zero/1.0/
+These image licenses apply to the photographs and their image adaptations.
+The panoramas below are available at 3840 × 1920 as sRGB WebP. The site
+displays the credit, original source, and license for the selected image.
 
-aviation-museum.webp
-  Aviation Museum — Sergej Majboroda
-  https://polyhaven.com/a/aviation_museum
+heron-bommie.webp — Heron Bommie, Great Barrier Reef
+  Underwater Earth / XL Catlin Seaview Survey / Christophe Bailhache
+  https://commons.wikimedia.org/wiki/File:Heron_Bommie_SVII.jpg
+  CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+  Converted to WebP.
 
-evening-museum-courtyard.webp
-  Evening Museum Courtyard — Grzegorz Wronkowski
-  https://polyhaven.com/a/evening_museum_courtyard
+red-square.webp — Red Square, Moscow
+  A.Savin, Wikipedia; cropped by Soerfm
+  https://commons.wikimedia.org/wiki/File:Panorama_360_Red_Square_edit.jpg
+  CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+  The source captures the full horizontal sweep but not the poles. The sky
+  and ground outside the captured strip are feathered color extensions of
+  the photograph’s edges. Converted to WebP.
 
-potsdamer-platz.webp
-  Potsdamer Platz — Greg Zaal
-  https://polyhaven.com/a/potsdamer_platz
+curiosity-sol-2082.webp — Gale Crater, Mars
+  MSL Sol 2082 - Spherical Projection
+  NASA/JPL-Caltech/MSSS/Kevin M. Gill
+  https://commons.wikimedia.org/wiki/File:MSL_Sol_2082_-_Spherical_Projection_(42223856724).jpg
+  CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
+  Converted to WebP.
 
-table-mountain-2.webp
-  Table Mountain 2 — Greg Zaal
-  https://polyhaven.com/a/table_mountain_2
+castor-summit.webp — Castor summit, Pennine Alps
+  Lino Schmid
+  https://commons.wikimedia.org/wiki/File:Castor_Spherical_Panorama.jpg
+  CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+  Converted to WebP.
 
-Transformed from the 1K equirectangular HDR originals to tone-mapped sRGB WebP.
+san-rocco-chapel.webp — San Rocco chapel, Faggeto Lario
+  Kaitu
+  https://commons.wikimedia.org/wiki/File:Cappella_di_San_Rocco_(Faggeto_Lario)_-_photosphere_of_interior.jpg
+  CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+  Converted to WebP.

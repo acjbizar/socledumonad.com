@@ -5,11 +5,14 @@ import { loadPanorama, panoramas } from '../www/panoramas.mjs';
 
 test('each listed panorama is present and selectable', async () => {
     for (const [index, path] of panoramas.entries()) {
-        const choice = await loadPanorama(async name => {
+        const choice = await loadPanorama(async entry => {
+            const name = entry.file;
             await access(new URL('../www/panoramas/' + name, import.meta.url));
             return name;
         }, panoramas, () => (index + 0.1) / panoramas.length);
-        assert.equal(choice, path);
+        assert.equal(choice, path.file);
+        assert.match(path.source, /^https:\/\//);
+        assert.match(path.licenseUrl, /^https:\/\//);
     }
 });
 
